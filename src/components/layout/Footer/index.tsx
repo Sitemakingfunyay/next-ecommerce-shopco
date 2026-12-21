@@ -2,33 +2,49 @@ import { cn } from "@/lib/utils";
 import { integralCF } from "@/styles/fonts";
 import React from "react";
 import { PaymentBadge, SocialNetworks } from "./footer.types";
-import { FaFacebookF, FaGithub, FaInstagram, FaTwitter } from "react-icons/fa";
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaPinterestP,
+  FaTiktok,
+  FaYoutube,
+} from "react-icons/fa6";
 import Link from "next/link";
 import LinksSection from "./LinksSection";
 import Image from "next/image";
 import NewsLetterSection from "./NewsLetterSection";
 import LayoutSpacing from "./LayoutSpacing";
 
-const socialsData: SocialNetworks[] = [
+const socialsData: (SocialNetworks & { label: string })[] = [
   {
     id: 1,
-    icon: <FaTwitter />,
-    url: "https://twitter.com",
-  },
-  {
-    id: 2,
-    icon: <FaFacebookF />,
-    url: "https://facebook.com",
-  },
-  {
-    id: 3,
+    label: "Instagram",
     icon: <FaInstagram />,
     url: "https://instagram.com",
   },
   {
+    id: 2,
+    label: "TikTok",
+    icon: <FaTiktok />,
+    url: "https://tiktok.com",
+  },
+  {
+    id: 3,
+    label: "Pinterest",
+    icon: <FaPinterestP />,
+    url: "https://pinterest.com",
+  },
+  {
     id: 4,
-    icon: <FaGithub />,
-    url: "https://github.com/mohammadoftadeh",
+    label: "Facebook",
+    icon: <FaFacebookF />,
+    url: "https://facebook.com",
+  },
+  {
+    id: 5,
+    label: "YouTube",
+    icon: <FaYoutube />,
+    url: "https://youtube.com",
   },
 ];
 
@@ -85,7 +101,10 @@ const Footer = () => {
                   <Link
                     href={social.url}
                     key={social.id}
-                    className="bg-white hover:bg-black hover:text-white transition-all mr-3 w-7 h-7 rounded-full border border-black/20 flex items-center justify-center p-1.5"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={social.label}
+                    className="bg-white hover:bg-black hover:text-white transition-all mr-3 w-8 h-8 rounded-full border border-black/20 flex items-center justify-center p-1.5"
                   >
                     {social.icon}
                   </Link>
@@ -105,7 +124,9 @@ const Footer = () => {
             <p className="text-sm text-center sm:text-left text-black/60 mb-4 sm:mb-0 sm:mr-1">
               Shop.co © Made by{" "}
               <Link
-                href="https://github.com/mohammadoftadeh"
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-black font-medium"
               >
                 Mohammad Oftadeh
@@ -113,7 +134,9 @@ const Footer = () => {
               {", "}
               Designed by{" "}
               <Link
-                href="https://www.figma.com/@hamzauix"
+                href="https://figma.com"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-black font-medium"
               >
                 Hamza Naeem
@@ -133,7 +156,7 @@ const Footer = () => {
                     src={badge.srcUrl}
                     width={33}
                     height={100}
-                    alt="user"
+                    alt="Payment method"
                     className="max-h-[15px]"
                   />
                 </span>
@@ -148,3 +171,4 @@ const Footer = () => {
 };
 
 export default Footer;
+
