@@ -47,7 +47,7 @@ const footerLinksData: FooterLinks[] = [
       {
         id: 23,
         label: "terms & conditions",
-        url: "#",
+        url: "https://next-ecommerce-shopco.vercel.app/terms.html",
       },
       {
         id: 24,
