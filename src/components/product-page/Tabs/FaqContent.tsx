@@ -42,6 +42,11 @@ const faqsData: FaqItem[] = [
     answer:
       "Outline the return window, conditions, and refund or exchange procedures.",
   },
+  {
+    question: "Why does the site not work sometimes?",
+    answer:
+      "cuz of a new feature broke and we had to rush fix witch can break whole site,",
+  },
 ];
 
 const FaqContent = () => {
