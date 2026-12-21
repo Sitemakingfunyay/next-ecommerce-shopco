@@ -77,8 +77,11 @@ const Header = ({ data }: { data: Product }) => {
             )}
           </div>
           <p className="text-sm sm:text-base text-black/60 mb-5">
-            This graphic t-shirt which is perfect for any occasion. Crafted from
-            a soft and breathable fabric, it offers superior comfort and style.
+            Stand out at every holiday party in our Rudolph Ugly Christmas Sweater.
+            Knitted in a festive red and green Fair Isle pattern with snowflakes and pine trees, 
+            this cozy crewneck pullover features a plush 3D red pom-pom nose, a striped knit scarf,
+            and glowing multicolor LED string
+            lights woven right into the antlers.
           </p>
           <hr className="h-[1px] border-t-black/10 mb-5" />
           <ColorSelection />
