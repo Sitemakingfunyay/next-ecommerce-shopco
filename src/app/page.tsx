@@ -23,6 +23,7 @@ export const newArrivalsData: Product[] = [
   makeProduct(4,"Striped Sleeve T-Shirt","pic4.png",160,4.5,30),
   makeProduct(16,"Camille Satin Slip Midi Dress","pic16.png",90,4.8),
   makeProduct(17,"Blue Cozy Jeans","pic17.png",70,4.6),
+  makeProduct(20,"Latest Graphic Shirt","pic13.png",55,4.7),
 ];
 
 export const topSellingData: Product[] = [
@@ -39,6 +40,7 @@ export const relatedProductData: Product[] = [
   makeProduct(13,"Gradient Graphic T-Shirt","pic13.png",145,3.5),
   makeProduct(14,"Polo with Tipping Details","pic14.png",180,4.5),
   makeProduct(15,"Black Striped T-Shirt","pic15.png",150,5,30),
+  makeProduct(21,"Modern Casual Shirt","pic13.png",65,4.8),
 ];
 
 export const reviewsData: Review[] = [
